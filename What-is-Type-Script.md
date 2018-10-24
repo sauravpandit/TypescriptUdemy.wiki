@@ -9,3 +9,14 @@ https://www.typescriptlang.org
 
 Typescript Play Ground
 https://www.typescriptlang.org/play/index.html
+
+Installing Typescript
+Use npm install command to install typescript.
+
+How to compile typescript?
+As we have already mentioned that typescript can not be use directly. We have to compile typescript before we use.
+we will use tsc filename command to compile a typescript
+
+How to create typescript config file
+tsc --init
+This coomand will create new typescript config file. It also indicate that the folder is having typescript code and if we want to compile all the typescript file then we will just type tsc in command line without file name.
