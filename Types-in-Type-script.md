@@ -1,0 +1,1 @@
+The most important thing in type script is Types.
